@@ -1,0 +1,6 @@
+  body{margin:0;overflow:hidden;font-family:sans-serif;color:#fff;touch-action:none;user-select:none}
+  #intro{position:fixed;inset:0;background:#0b0710;z-index:2;padding:12vh 8vw;font:18px/1.7 monospace;color:#ff6ab8;white-space:pre-wrap}
+  button{font:bold 18px sans-serif;background:#ff1493;color:#fff;border:0;border-radius:30px;padding:14px 28px}
+  #start{position:absolute;bottom:12vh;left:8vw;display:none}
+  #ui{position:fixed;bottom:20px;width:100%;text-align:center;text-shadow:0 1px 6px #000}
+  #pickbox{position:fixed;top:10px;left:10px;text-shadow:0 1px 6px #000}
