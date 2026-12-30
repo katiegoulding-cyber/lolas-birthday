@@ -349,10 +349,10 @@ renderer.setAnimationLoop((ms) => {
 // the typing intro
 const lines = `> running birthday.exe ...
 
-happy birthday LOLA
+HAPPY BIRTHDAY LOLA
 
-i made you this computer program.
-i hope you enjoy it :)
+i hope you like this computer program i made you
+love you
 `;
 let n = 0;
 const typer = setInterval(() => {
